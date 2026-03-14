@@ -1,268 +1,767 @@
-export default function NeuroRisePremiumSite() {
-
-const nav=[
-{label:"About",href:"#about"},
-{label:"Programs",href:"#programs"},
-{label:"Free Guide",href:"#guide"},
-{label:"Seminars",href:"#seminars"},
-{label:"Book",href:"#book"}
-]
-
-const pillars=[
-{
- title:"Neurodivergent Performance",
- text:"Strategic systems for ADHD, autism, learning differences, and high‑capacity thinkers who need structure rather than pressure."
-},
-{
- title:"Brain Injury Confidence Rebuild",
- text:"Education‑based guidance for individuals rebuilding focus, pacing, and identity after concussion or brain injury disruption."
-},
-{
- title:"Executive Function Mastery",
- text:"Real‑world planning, organization, cognitive stamina, and productivity systems grounded in 25+ years of educational practice."
-},
-{
- title:"Adventure‑Driven Growth",
- text:"A rare perspective combining experiential challenge, outdoor learning, and confidence rebuilding."
-}
-]
-
-const programs=[
-{
- title:"Strategy Intensive",
- price:"$297",
- subtitle:"90‑Minute Deep Dive",
- features:[
- "Full cognitive and learning strategy review",
- "Executive functioning map",
- "Fatigue and pacing strategy",
- "Action roadmap"
- ]
-},
-{
- title:"Elite Coaching",
- price:"$1500/mo",
- subtitle:"Private Mentorship",
- features:[
- "4 monthly private sessions",
- "Unlimited email support",
- "Systems for productivity and recovery",
- "High‑touch guidance"
- ],
- featured:true
-},
-{
- title:"NeuroRise Mastermind",
- price:"$597",
- subtitle:"4‑Week Cohort",
- features:[
- "Weekly live training",
- "Accountability",
- "Community learning",
- "Implementation guides"
- ]
-},
-{
- title:"Corporate Training",
- price:"$4500+",
- subtitle:"Schools & Organizations",
- features:[
- "Professional development seminars",
- "Invisible disability awareness",
- "Neurodivergent performance systems",
- "Leadership frameworks"
- ]
-}
-]
-
-return(
-<div className="min-h-screen bg-black text-white">
-
-<header className="border-b border-white/10 bg-black">
-<div className="max-w-7xl mx-auto flex justify-between items-center px-6 py-5">
-
-<div>
-<div className="text-xl font-semibold">NeuroRise</div>
-<div className="text-xs text-teal-400 tracking-widest uppercase">Brain Performance Coaching</div>
-</div>
-
-<nav className="hidden md:flex gap-8 text-sm">
-{nav.map(i=> (
-<a key={i.label} href={i.href} className="hover:text-teal-300">{i.label}</a>
-))}
-</nav>
-
-<a href="#book" className="bg-teal-400 text-black px-5 py-2 rounded-xl font-semibold">Book Session</a>
-
-</div>
-</header>
-
-
-<section className="max-w-7xl mx-auto px-6 py-28 grid lg:grid-cols-2 gap-16">
-
-<div>
-
-<h1 className="text-5xl font-bold leading-tight">
-Neurodivergence & Brain Injury Coaching for High‑Functioning Thinkers
-</h1>
-
-<p className="mt-8 text-xl text-gray-300">
-Melanie Gagnon, M.Sc.Ed., helps neurodivergent adults, professionals, and brain injury survivors rebuild confidence, focus, and sustainable performance.
-</p>
-
-<div className="mt-10 flex gap-4">
-<a href="#guide" className="bg-teal-400 text-black px-6 py-3 rounded-xl font-semibold">Get Free Guide</a>
-<a href="#programs" className="border border-white/30 px-6 py-3 rounded-xl">View Programs</a>
-</div>
-
-<div className="mt-12 grid grid-cols-3 gap-6 text-center">
-
-<div>
-<div className="text-3xl font-bold">25+</div>
-<div className="text-gray-400 text-sm">Years Experience</div>
-</div>
-
-<div>
-<div className="text-3xl font-bold">M.Sc.Ed.</div>
-<div className="text-gray-400 text-sm">Special Education</div>
-</div>
-
-<div>
-<div className="text-3xl font-bold">100s</div>
-<div className="text-gray-400 text-sm">Students Supported</div>
-</div>
-
-</div>
-
-</div>
-
-<div className="bg-gradient-to-br from-teal-900 to-black rounded-3xl p-10 border border-white/10">
-
-<h2 className="text-3xl font-semibold">Free Guide</h2>
-
-<p className="mt-4 text-gray-300">
-Brain‑Friendly Systems for Focus, Confidence, and Cognitive Recovery
-</p>
-
-<div className="mt-8 space-y-4">
-
-<input placeholder="Name" className="w-full p-3 rounded-lg bg-black border border-white/20"/>
-<input placeholder="Email" className="w-full p-3 rounded-lg bg-black border border-white/20"/>
-
-<button className="w-full bg-teal-400 text-black py-3 rounded-xl font-semibold">Send My Guide</button>
-
-</div>
-
-</div>
-
-</section>
-
-
-<section id="about" className="max-w-7xl mx-auto px-6 py-24">
-
-<h2 className="text-4xl font-bold mb-12">Why Melanie Is Different</h2>
-
-<div className="grid md:grid-cols-4 gap-8">
-
-{pillars.map(p=> (
-<div key={p.title} className="bg-neutral-900 p-8 rounded-2xl border border-white/10">
-<h3 className="text-xl font-semibold">{p.title}</h3>
-<p className="mt-4 text-gray-400">{p.text}</p>
-</div>
-))}
-
-</div>
-
-</section>
-
-
-<section id="programs" className="bg-neutral-950 py-28">
-
-<div className="max-w-7xl mx-auto px-6">
-
-<h2 className="text-4xl font-bold mb-16">Programs</h2>
-
-<div className="grid md:grid-cols-4 gap-8">
-
-{programs.map(p=> (
-<div key={p.title} className={`p-8 rounded-2xl border ${p.featured?"bg-white text-black":"bg-black border-white/10"}`}>
-
-<h3 className="text-xl font-semibold">{p.title}</h3>
-
-<p className="text-sm mt-1 opacity-70">{p.subtitle}</p>
-
-<div className="text-3xl font-bold mt-4">{p.price}</div>
-
-<ul className="mt-6 space-y-2 text-sm">
-{p.features.map(f=> <li key={f}>• {f}</li>)}
-</ul>
-
-<button className={`mt-8 w-full py-3 rounded-xl font-semibold ${p.featured?"bg-black text-white":"bg-teal-400 text-black"}`}>
-Learn More
-</button>
-
-</div>
-))}
-
-</div>
-
-</div>
-
-</section>
-
-
-<section id="seminars" className="max-w-7xl mx-auto px-6 py-24">
-
-<h2 className="text-4xl font-bold">Speaking & Seminars</h2>
-
-<p className="mt-6 text-xl text-gray-300 max-w-3xl">
-Melanie delivers high‑impact seminars for schools, organizations, and leadership teams on neurodivergent performance, invisible disabilities, and brain‑friendly systems.
-</p>
-
-<div className="mt-12 grid md:grid-cols-2 gap-8">
-
-<div className="bg-neutral-900 p-8 rounded-2xl">
-<h3 className="text-xl font-semibold">Keynote</h3>
-<p className="mt-2">$5,000 – $9,000</p>
-</div>
-
-<div className="bg-neutral-900 p-8 rounded-2xl">
-<h3 className="text-xl font-semibold">Corporate Workshop</h3>
-<p className="mt-2">$4,500 – $8,000</p>
-</div>
-
-</div>
-
-</section>
-
-
-<section id="book" className="bg-teal-900 py-24">
-
-<div className="max-w-5xl mx-auto text-center px-6">
-
-<h2 className="text-4xl font-bold">Start With a Strategy Session</h2>
-
-<p className="mt-6 text-xl">
-The Strategy Intensive is the fastest way to clarify your path forward.
-</p>
-
-<a className="inline-block mt-10 bg-black text-white px-8 py-4 rounded-xl font-semibold">
-Book Now
-</a>
-
-</div>
-
-</section>
-
-
-<footer className="border-t border-white/10 py-10 text-center text-sm text-gray-400">
-
-<p>
-Disclaimer: NeuroRise Learning provides coaching, education, and seminar services only. These services are not medical, psychological, or therapeutic treatment.
-</p>
-
-</footer>
-
-</div>
-)
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuroRise Learning | Neurodivergence & Brain-Friendly Coaching</title>
+  <meta name="description" content="Premium coaching and seminars for neurodivergence, brain-friendly performance, executive functioning, and cognitive recovery support." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #07111a;
+      --bg-soft: #0d1b27;
+      --panel: rgba(255,255,255,0.06);
+      --panel-strong: rgba(255,255,255,0.1);
+      --text: #f8fafc;
+      --muted: #b6c2cf;
+      --line: rgba(255,255,255,0.12);
+      --accent: #5eead4;
+      --accent-dark: #0f172a;
+      --white: #ffffff;
+      --shadow: 0 20px 60px rgba(0,0,0,0.35);
+      --radius-xl: 28px;
+      --radius-lg: 20px;
+      --max: 1200px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(94,234,212,0.16), transparent 28%),
+        linear-gradient(135deg, #061019 0%, #0b1622 45%, #112234 100%);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(16px);
+      background: rgba(7,17,26,0.72);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+    }
+
+    .brand-title {
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      font-size: 1.15rem;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+
+    .nav {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .nav a {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .nav a:hover { color: var(--white); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 22px;
+      border-radius: 16px;
+      font-weight: 700;
+      transition: transform .18s ease, opacity .18s ease, background .18s ease;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--accent);
+      color: #05222a;
+      box-shadow: 0 12px 30px rgba(94,234,212,0.18);
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,0.06);
+      border-color: var(--line);
+      color: var(--white);
+    }
+    .btn-dark {
+      background: #09131d;
+      color: var(--white);
+      border-color: rgba(255,255,255,0.08);
+    }
+
+    .hero {
+      padding: 64px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.06);
+      color: #c8fff5;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 18px 0 0;
+      font-size: clamp(2.6rem, 5vw, 5rem);
+      line-height: 1.02;
+      letter-spacing: -0.05em;
+      font-weight: 800;
+    }
+
+    .hero-copy {
+      font-size: 1.14rem;
+      color: var(--muted);
+      max-width: 760px;
+      margin-top: 22px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .stat {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.7rem;
+      letter-spacing: -0.04em;
+    }
+
+    .stat span {
+      display: block;
+      margin-top: 4px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .panel {
+      background: linear-gradient(180deg, rgba(255,255,255,0.09), rgba(255,255,255,0.05));
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .panel h2, .section h2 {
+      margin: 0;
+      font-size: clamp(2rem, 3vw, 3.5rem);
+      line-height: 1.06;
+      letter-spacing: -0.04em;
+    }
+
+    .panel p.lead,
+    .section .lead {
+      color: var(--muted);
+      font-size: 1.06rem;
+      margin-top: 14px;
+      max-width: 760px;
+    }
+
+    .lead-form {
+      display: grid;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .lead-form input,
+    .lead-form textarea,
+    .lead-form select {
+      width: 100%;
+      background: rgba(255,255,255,0.95);
+      color: #102030;
+      border: none;
+      border-radius: 14px;
+      padding: 15px 16px;
+      font: inherit;
+    }
+
+    .tiny {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .section {
+      padding: 76px 0;
+    }
+
+    .section-light {
+      background: rgba(255,255,255,0.98);
+      color: #0f172a;
+    }
+
+    .section-light .lead,
+    .section-light p,
+    .section-light li,
+    .section-light .muted { color: #475569; }
+
+    .kicker {
+      color: #14b8a6;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-weight: 700;
+      font-size: 0.78rem;
+      margin-bottom: 12px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 26px;
+    }
+
+    .section-light .card {
+      background: #f8fafc;
+      border-color: #e2e8f0;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 1.25rem;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+    }
+
+    .card p { margin: 12px 0 0; }
+
+    .bullets {
+      padding-left: 18px;
+      margin: 16px 0 0;
+    }
+
+    .bullets li + li { margin-top: 8px; }
+
+    .offers {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+      margin-top: 34px;
+    }
+
+    .offer {
+      border-radius: 24px;
+      padding: 28px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.04);
+      position: relative;
+    }
+
+    .offer.featured {
+      background: linear-gradient(180deg, #ffffff, #edfdfb);
+      color: #0f172a;
+      border-color: rgba(20,184,166,0.18);
+      box-shadow: 0 24px 60px rgba(2, 132, 199, 0.08);
+    }
+
+    .badge {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: var(--accent);
+      color: #05222a;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 8px 10px;
+      border-radius: 999px;
+    }
+
+    .offer .subtitle {
+      color: inherit;
+      opacity: .7;
+      margin-top: 4px;
+      font-size: 0.92rem;
+    }
+
+    .price {
+      font-size: 2.3rem;
+      font-weight: 800;
+      letter-spacing: -0.05em;
+      margin-top: 16px;
+    }
+
+    .offer p { margin-top: 16px; }
+
+    .topic-list,
+    .faq-list,
+    .testimonial-list,
+    .post-list {
+      display: grid;
+      gap: 18px;
+      margin-top: 26px;
+    }
+
+    .topic,
+    .faq,
+    .testimonial,
+    .post-item {
+      border-radius: 20px;
+      padding: 22px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.04);
+    }
+
+    .section-light .topic,
+    .section-light .faq,
+    .section-light .testimonial,
+    .section-light .post-item {
+      background: #ffffff;
+      border-color: #e2e8f0;
+      box-shadow: 0 8px 30px rgba(15, 23, 42, 0.04);
+    }
+
+    .cta-band {
+      background: linear-gradient(180deg, rgba(94,234,212,0.18), rgba(255,255,255,0.04));
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 34px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 42px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--white);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font: inherit;
+    }
+
+    .booking-form {
+      display: grid;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .booking-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 1100px) {
+      .hero-grid,
+      .grid-2,
+      .cta-band,
+      .offers,
+      .grid-4 {
+        grid-template-columns: 1fr 1fr;
+      }
+      .offers { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 780px) {
+      .nav {
+        display: none;
+        position: absolute;
+        left: 16px;
+        right: 16px;
+        top: 74px;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 18px;
+        background: rgba(7,17,26,0.96);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+      }
+      .nav.open { display: flex; }
+      .mobile-toggle { display: inline-flex; }
+      .topbar-inner { position: relative; }
+      .hero-grid,
+      .grid-2,
+      .grid-4,
+      .offers,
+      .cta-band,
+      .booking-grid,
+      .stats {
+        grid-template-columns: 1fr;
+      }
+      .hero { padding-top: 34px; }
+      .panel, .card, .offer, .topic, .faq, .testimonial, .post-item { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <div class="brand-title">NeuroRise Learning</div>
+        <div class="brand-sub">Neuro-informed coaching and seminars</div>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle">Menu</button>
+
+      <nav class="nav" id="navMenu">
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#guide">Free Guide</a>
+        <a href="#seminars">Seminars</a>
+        <a href="#book">Book</a>
+      </nav>
+
+      <a class="btn btn-primary" href="#book">Book Session</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Premium LinkedIn-ready authority funnel</div>
+          <h1>Neurodivergence &amp; Brain-Friendly Coaching for High-Functioning Thinkers</h1>
+          <p class="hero-copy">
+            Melanie Gagnon, M.Sc.Ed., helps neurodivergent adults, educators, professionals, and people navigating cognitive disruption build practical systems for focus, confidence, executive functioning, and sustainable performance.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#guide">Get the Free Guide</a>
+            <a class="btn btn-secondary" href="#programs">Explore Programs</a>
+          </div>
+          <div class="stats">
+            <div class="stat">
+              <strong>25+</strong>
+              <span>Years supporting diverse learners</span>
+            </div>
+            <div class="stat">
+              <strong>M.Sc.Ed.</strong>
+              <span>Special education specialist</span>
+            </div>
+            <div class="stat">
+              <strong>Rare Niche</strong>
+              <span>Education + neurodivergence + cognitive recovery support</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="panel" id="guide">
+          <div class="kicker">Free guide</div>
+          <h2>Brain-Friendly Systems for Focus, Confidence, and Cognitive Recovery</h2>
+          <p class="lead">
+            A trust-building download for LinkedIn traffic that positions you as a premium specialist and guides readers toward your Strategy Intensive, coaching, or seminar offers.
+          </p>
+          <form class="lead-form" action="#" method="post">
+            <input type="text" name="name" placeholder="Your name" />
+            <input type="email" name="email" placeholder="Your email" />
+            <button class="btn btn-primary" type="submit">Send My Guide</button>
+          </form>
+          <div class="tiny">
+            Replace this form later with your MailerLite, ConvertKit, Mailchimp, or Flodesk embed code.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-light" id="about">
+      <div class="container grid-2">
+        <div>
+          <div class="kicker">About Melanie</div>
+          <h2>Authority with warmth, structure, and lived understanding.</h2>
+          <p class="lead">
+            Melanie Gagnon is a Special Education Specialist with a Master of Science in Education and more than 25 years of experience supporting diverse learners across school, individualized, and experiential environments.
+          </p>
+          <p>
+            Her work blends education, executive functioning strategy, neurodivergent learning support, and confidence rebuilding for people navigating complex cognitive realities.
+          </p>
+          <p>
+            Services are positioned as coaching, education, and seminar-based support. They are not medical, psychological, or therapeutic treatment.
+          </p>
+        </div>
+        <div class="grid-4">
+          <div class="card">
+            <h3>Neurodivergent Performance</h3>
+            <p>Strategic systems for ADHD, autism, learning differences, and high-capacity thinkers who need structure instead of shame.</p>
+          </div>
+          <div class="card">
+            <h3>Brain Injury Confidence Rebuild</h3>
+            <p>Education-based guidance for rebuilding focus, pacing, and identity after concussion or brain injury disruption.</p>
+          </div>
+          <div class="card">
+            <h3>Executive Function Mastery</h3>
+            <p>Practical systems for planning, organization, cognitive stamina, and follow-through.</p>
+          </div>
+          <div class="card">
+            <h3>Adventure-Driven Growth</h3>
+            <p>A distinct perspective combining challenge, experiential learning, and confidence building.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="kicker">Programs</div>
+        <h2>A premium offer ladder that moves interest into action.</h2>
+        <p class="lead">
+          This structure gives you an accessible entry point, a premium core offer, and higher-ticket seminar and organizational services.
+        </p>
+
+        <div class="offers">
+          <div class="offer">
+            <h3>Strategy Intensive</h3>
+            <div class="subtitle">90-minute deep dive</div>
+            <div class="price">$297</div>
+            <p>A premium starting point for adults, parents, educators, and professionals seeking clarity, direction, and a practical roadmap.</p>
+            <ul class="bullets">
+              <li>Personalized cognitive and learning strategy review</li>
+              <li>Executive functioning map</li>
+              <li>Fatigue and pacing strategy</li>
+              <li>Follow-up action summary</li>
+            </ul>
+            <div style="margin-top:22px"><a class="btn btn-primary" href="#book">Book Intensive</a></div>
+          </div>
+
+          <div class="offer featured">
+            <div class="badge">Core offer</div>
+            <h3>Elite Coaching</h3>
+            <div class="subtitle">Private mentorship</div>
+            <div class="price">$1,500/mo</div>
+            <p>High-touch ongoing support for people rebuilding systems, consistency, confidence, and sustainable performance over time.</p>
+            <ul class="bullets">
+              <li>Four private sessions monthly</li>
+              <li>Email support between sessions</li>
+              <li>Executive functioning and pacing systems</li>
+              <li>Implementation guidance and accountability</li>
+            </ul>
+            <div style="margin-top:22px"><a class="btn btn-dark" href="#book">Apply for Coaching</a></div>
+          </div>
+
+          <div class="offer">
+            <h3>NeuroRise Mastermind</h3>
+            <div class="subtitle">4-week cohort</div>
+            <div class="price">$597</div>
+            <p>A group program for practical teaching, shared momentum, and lower-friction entry into your world.</p>
+            <ul class="bullets">
+              <li>Weekly live teaching</li>
+              <li>Implementation worksheets</li>
+              <li>Q&amp;A support</li>
+              <li>Excellent fit for LinkedIn audiences</li>
+            </ul>
+            <div style="margin-top:22px"><a class="btn btn-primary" href="#book">Join the Next Cohort</a></div>
+          </div>
+
+          <div class="offer">
+            <h3>Corporate / School Training</h3>
+            <div class="subtitle">Half-day and keynote options</div>
+            <div class="price">$4,500+</div>
+            <p>Professional development and seminar offers for schools, leadership teams, organizations, and support staff.</p>
+            <ul class="bullets">
+              <li>Custom seminar topics</li>
+              <li>Invisible disability awareness</li>
+              <li>Brain-friendly systems for performance</li>
+              <li>Action-oriented takeaways</li>
+            </ul>
+            <div style="margin-top:22px"><a class="btn btn-primary" href="#book">Request a Proposal</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="seminars">
+      <div class="container grid-2">
+        <div>
+          <div class="kicker">Seminars &amp; speaking</div>
+          <h2>Seminars that convert expertise into organizational revenue.</h2>
+          <p class="lead">
+            Melanie delivers high-impact presentations for schools, organizations, and leadership teams on neurodivergent learning, invisible disability, brain-friendly systems, and confidence rebuilding after cognitive disruption.
+          </p>
+          <div class="topic-list">
+            <div class="topic">Supporting neurodivergent learners without lowering expectations</div>
+            <div class="topic">Brain-friendly systems for fatigue, focus, and follow-through</div>
+            <div class="topic">Invisible disabilities in education and the workplace</div>
+            <div class="topic">Confidence rebuilding after cognitive disruption</div>
+          </div>
+        </div>
+
+        <div class="card" style="background:#f8fafc;border-color:#e2e8f0;">
+          <h3>Suggested speaking rates</h3>
+          <ul class="bullets">
+            <li>Virtual seminar / LinkedIn Live: $750–$2,500</li>
+            <li>Half-day training: $3,500–$5,500</li>
+            <li>Full-day workshop: $6,500–$9,500</li>
+            <li>Keynote: $5,000–$8,500</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div>
+          <div class="kicker">Lead magnet and email funnel</div>
+          <h2>The free guide that feeds the whole business.</h2>
+          <p class="lead">
+            Offer the guide first, then move qualified readers into a Strategy Intensive, group program, coaching, or seminar inquiry.
+          </p>
+          <div class="topic-list">
+            <div class="topic">Email 1 — deliver the guide</div>
+            <div class="topic">Email 2 — establish credibility and your perspective</div>
+            <div class="topic">Email 3 — teach one practical strategy</div>
+            <div class="topic">Email 4 — invite readers to the Strategy Intensive</div>
+          </div>
+        </div>
+        <div>
+          <div class="kicker">LinkedIn content engine</div>
+          <h2>Post ideas that position you as the go-to voice.</h2>
+          <div class="post-list">
+            <div class="post-item">Why high-functioning brain injury survivors are often the most misunderstood</div>
+            <div class="post-item">What neurodivergent adults actually need is not more pressure, but better systems</div>
+            <div class="post-item">Five signs cognitive fatigue is affecting performance more than people realize</div>
+            <div class="post-item">How schools and workplaces can support invisible disability without lowering standards</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="kicker">Social proof</div>
+        <h2>Replace these placeholders with real testimonials.</h2>
+        <p class="lead">As soon as you have workshop feedback, school results, or client comments, add them here. This section will materially improve conversions.</p>
+        <div class="testimonial-list" style="grid-template-columns:repeat(3,1fr); display:grid;">
+          <div class="testimonial">
+            “Melanie translates complex cognitive challenges into practical, compassionate strategies people can actually use.”
+          </div>
+          <div class="testimonial">
+            “She sees both the human being and the system around them. Her guidance is grounded, insightful, and deeply empowering.”
+          </div>
+          <div class="testimonial">
+            “What makes Melanie different is the combination of educational expertise, lived understanding, and real-world problem solving.”
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="book">
+      <div class="container cta-band">
+        <div>
+          <div class="kicker">Book now</div>
+          <h2>Start with a Strategy Intensive or request a seminar proposal.</h2>
+          <p class="lead">
+            This two-path model captures both warm buyers and organizations looking for a trusted expert voice.
+          </p>
+        </div>
+        <div class="panel" style="padding:24px;">
+          <form class="booking-form" action="#" method="post">
+            <div class="booking-grid">
+              <input type="text" placeholder="Your name" />
+              <input type="email" placeholder="Email" />
+            </div>
+            <select>
+              <option>I'm interested in...</option>
+              <option>Strategy Intensive</option>
+              <option>Elite Coaching</option>
+              <option>Mastermind</option>
+              <option>Corporate / School Training</option>
+              <option>Speaking / Keynote</option>
+            </select>
+            <textarea rows="4" placeholder="Tell me a little about what you need"></textarea>
+            <button class="btn btn-primary" type="submit">Send Inquiry</button>
+          </form>
+          <div class="tiny">Replace this form later with your Calendly link, Tally form, Paperform, or a contact form service.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        Disclaimer: NeuroRise Learning provides coaching, education, and seminar services only. These services are not medical, psychological, or therapeutic treatment and are not a substitute for licensed care.
+      </p>
+      <p style="margin-top:10px;">© NeuroRise Learning. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('mobileToggle');
+    const nav = document.getElementById('navMenu');
+    if (toggle && nav) {
+      toggle.addEventListener('click', () => {
+        nav.classList.toggle('open');
+      });
+    }
+  </script>
+</body>
+</html>
