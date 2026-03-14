@@ -1,497 +1,268 @@
-export default function NeuroRiseLandingPage() {
-  const nav = [
-    { label: "About", href: "#about" },
-    { label: "Programs", href: "#programs" },
-    { label: "Lead Magnet", href: "#lead-magnet" },
-    { label: "Seminars", href: "#seminars" },
-    { label: "FAQ", href: "#faq" },
-  ];
+export default function NeuroRisePremiumSite() {
 
-  const pillars = [
-    {
-      title: "Neurodivergent Learning",
-      text: "Practical systems for ADHD, autism, learning disabilities, cognitive overload, and high-capacity thinkers who need better structure, not more shame.",
-    },
-    {
-      title: "Brain Injury Recovery Support",
-      text: "Education and coaching for individuals rebuilding confidence, pacing, and day-to-day function after concussion or brain injury-related disruption.",
-    },
-    {
-      title: "Special Education Expertise",
-      text: "Over 25 years supporting diverse learners across school, family, and individualized learning environments with real-world strategies that actually translate.",
-    },
-    {
-      title: "Adventure-Based Growth",
-      text: "A rare lens that blends challenge, confidence-building, experiential learning, and identity recovery for people rebuilding trust in themselves.",
-    },
-  ];
+const nav=[
+{label:"About",href:"#about"},
+{label:"Programs",href:"#programs"},
+{label:"Free Guide",href:"#guide"},
+{label:"Seminars",href:"#seminars"},
+{label:"Book",href:"#book"}
+]
 
-  const outcomes = [
-    "Clearer routines and reduced mental clutter",
-    "Improved planning, pacing, and follow-through",
-    "Practical supports for fatigue, overwhelm, and cognitive strain",
-    "Better communication with schools, workplaces, and family systems",
-    "Renewed self-trust and a strengths-based path forward",
-  ];
+const pillars=[
+{
+ title:"Neurodivergent Performance",
+ text:"Strategic systems for ADHD, autism, learning differences, and high‑capacity thinkers who need structure rather than pressure."
+},
+{
+ title:"Brain Injury Confidence Rebuild",
+ text:"Education‑based guidance for individuals rebuilding focus, pacing, and identity after concussion or brain injury disruption."
+},
+{
+ title:"Executive Function Mastery",
+ text:"Real‑world planning, organization, cognitive stamina, and productivity systems grounded in 25+ years of educational practice."
+},
+{
+ title:"Adventure‑Driven Growth",
+ text:"A rare perspective combining experiential challenge, outdoor learning, and confidence rebuilding."
+}
+]
 
-  const programs = [
-    {
-      title: "Strategy Intensive",
-      price: "$247",
-      subtitle: "90-minute private session",
-      description:
-        "A premium starting point for adults, parents, educators, or professionals who want clarity, practical direction, and a personalized action map.",
-      features: [
-        "90-minute session",
-        "Personalized cognitive and learning strategy review",
-        "Strengths, bottlenecks, and next-step plan",
-        "Follow-up summary email",
-      ],
-      cta: "Book Intensive",
-    },
-    {
-      title: "1:1 Coaching",
-      price: "$1,200/month",
-      subtitle: "4 sessions per month",
-      description:
-        "Ongoing high-touch support for people rebuilding systems, confidence, and consistency over time.",
-      features: [
-        "Four coaching sessions monthly",
-        "Executive functioning and pacing systems",
-        "Email check-ins between sessions",
-        "Ideal for sustained implementation",
-      ],
-      featured: true,
-      cta: "Apply for Coaching",
-    },
-    {
-      title: "Group Seminar Series",
-      price: "$497/person",
-      subtitle: "4-week live cohort",
-      description:
-        "A more accessible offer that builds trust, demonstrates expertise, and moves qualified people toward higher-ticket services.",
-      features: [
-        "Weekly live teaching",
-        "Implementation worksheets",
-        "Live Q&A support",
-        "Excellent for LinkedIn audiences",
-      ],
-      cta: "Join the Next Cohort",
-    },
-    {
-      title: "Corporate / School Training",
-      price: "$3,500+",
-      subtitle: "Half-day and keynote options",
-      description:
-        "Professional development and seminar offers for schools, teams, organizations, and leadership groups.",
-      features: [
-        "Custom seminar topics",
-        "Action-oriented takeaways",
-        "Invisible disability awareness",
-        "Brain-friendly systems for performance",
-      ],
-      cta: "Request a Proposal",
-    },
-  ];
+const programs=[
+{
+ title:"Strategy Intensive",
+ price:"$297",
+ subtitle:"90‑Minute Deep Dive",
+ features:[
+ "Full cognitive and learning strategy review",
+ "Executive functioning map",
+ "Fatigue and pacing strategy",
+ "Action roadmap"
+ ]
+},
+{
+ title:"Elite Coaching",
+ price:"$1500/mo",
+ subtitle:"Private Mentorship",
+ features:[
+ "4 monthly private sessions",
+ "Unlimited email support",
+ "Systems for productivity and recovery",
+ "High‑touch guidance"
+ ],
+ featured:true
+},
+{
+ title:"NeuroRise Mastermind",
+ price:"$597",
+ subtitle:"4‑Week Cohort",
+ features:[
+ "Weekly live training",
+ "Accountability",
+ "Community learning",
+ "Implementation guides"
+ ]
+},
+{
+ title:"Corporate Training",
+ price:"$4500+",
+ subtitle:"Schools & Organizations",
+ features:[
+ "Professional development seminars",
+ "Invisible disability awareness",
+ "Neurodivergent performance systems",
+ "Leadership frameworks"
+ ]
+}
+]
 
-  const testimonials = [
-    {
-      quote:
-        "Melanie has a rare ability to translate complex cognitive challenges into practical, compassionate strategies that people can actually use.",
-      name: "Educator / Colleague",
-    },
-    {
-      quote:
-        "She sees both the human being and the system around them. Her guidance is grounded, insightful, and deeply empowering.",
-      name: "Parent / Professional",
-    },
-    {
-      quote:
-        "What makes Melanie different is the combination of educational expertise, lived understanding, and real-world problem solving.",
-      name: "Workshop Participant",
-    },
-  ];
+return(
+<div className="min-h-screen bg-black text-white">
 
-  const faqs = [
-    {
-      q: "Is this therapy or medical treatment?",
-      a: "No. NeuroRise Learning provides coaching, education, seminars, and practical strategy support. Services are not medical, psychological, or therapeutic treatment and are not a substitute for licensed care.",
-    },
-    {
-      q: "Who is this best suited for?",
-      a: "Adults, parents, educators, organizations, and professionals seeking structured support around neurodivergence, brain-friendly learning, executive functioning, cognitive fatigue, confidence rebuilding, and day-to-day performance.",
-    },
-    {
-      q: "Do you work with organizations and schools?",
-      a: "Yes. Training, seminars, and keynote-style talks can be tailored for schools, leadership teams, educators, support staff, and organizations.",
-    },
-    {
-      q: "How do I start?",
-      a: "The best first step is the Strategy Intensive. It creates a clear roadmap and helps determine whether ongoing coaching, a group seminar, or organizational training is the right fit.",
-    },
-  ];
+<header className="border-b border-white/10 bg-black">
+<div className="max-w-7xl mx-auto flex justify-between items-center px-6 py-5">
 
-  const linkedInPosts = [
-    "Why high-functioning brain injury survivors are often the most misunderstood",
-    "What neurodivergent adults actually need is not more pressure, but better systems",
-    "Five signs cognitive fatigue is affecting performance more than people realize",
-    "How schools and workplaces can support invisible disability without lowering standards",
-  ];
+<div>
+<div className="text-xl font-semibold">NeuroRise</div>
+<div className="text-xs text-teal-400 tracking-widest uppercase">Brain Performance Coaching</div>
+</div>
 
-  return (
-    <div className="min-h-screen bg-stone-50 text-slate-900">
-      <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/90 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 md:px-10 lg:px-12">
-          <div>
-            <div className="text-lg font-semibold tracking-tight text-slate-900">NeuroRise Learning</div>
-            <div className="text-xs uppercase tracking-[0.24em] text-teal-700">Neuro-informed coaching and seminars</div>
-          </div>
-          <nav className="hidden items-center gap-7 md:flex">
-            {nav.map((item) => (
-              <a key={item.label} href={item.href} className="text-sm font-medium text-slate-600 transition hover:text-slate-900">
-                {item.label}
-              </a>
-            ))}
-          </nav>
-          <a href="#lead-magnet" className="rounded-2xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:-translate-y-0.5">
-            Get the Free Guide
-          </a>
-        </div>
-      </header>
+<nav className="hidden md:flex gap-8 text-sm">
+{nav.map(i=> (
+<a key={i.label} href={i.href} className="hover:text-teal-300">{i.label}</a>
+))}
+</nav>
 
-      <section className="relative overflow-hidden bg-[radial-gradient(circle_at_top_left,_rgba(20,184,166,0.18),_transparent_35%),linear-gradient(135deg,#0f172a_0%,#111827_45%,#1e293b_100%)] text-white">
-        <div className="absolute inset-0 opacity-10">
-          <div className="h-full w-full bg-[linear-gradient(to_right,white_1px,transparent_1px),linear-gradient(to_bottom,white_1px,transparent_1px)] bg-[size:44px_44px]" />
-        </div>
-        <div className="relative mx-auto grid max-w-7xl gap-12 px-6 py-20 md:px-10 lg:grid-cols-[1.1fr_0.9fr] lg:px-12 lg:py-28">
-          <div className="max-w-3xl">
-            <div className="mb-5 inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm font-medium tracking-wide text-teal-200 backdrop-blur">
-              LinkedIn-ready authority funnel
-            </div>
-            <h1 className="text-4xl font-semibold leading-tight md:text-6xl">
-              Coaching and seminars for neurodivergence, brain injury recovery support, and brain-friendly performance.
-            </h1>
-            <p className="mt-8 max-w-2xl text-lg leading-8 text-slate-300 md:text-xl">
-              Melanie Gagnon, M.Sc. Ed., helps adults, educators, families, and organizations create practical systems for learning, cognitive stamina, confidence, and sustainable follow-through.
-            </p>
-            <div className="mt-10 flex flex-wrap gap-4">
-              <a href="#lead-magnet" className="rounded-2xl bg-teal-400 px-6 py-3.5 text-base font-semibold text-slate-900 shadow-lg shadow-teal-950/30 transition hover:-translate-y-0.5">
-                Download the Free Guide
-              </a>
-              <a href="#programs" className="rounded-2xl border border-white/20 bg-white/10 px-6 py-3.5 text-base font-semibold text-white backdrop-blur transition hover:bg-white/15">
-                Explore Programs
-              </a>
-            </div>
-            <div className="mt-10 grid gap-4 text-sm text-slate-300 sm:grid-cols-3">
-              <div className="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur">
-                <div className="text-2xl font-semibold text-white">25+ Years</div>
-                <div className="mt-1">supporting diverse learners</div>
-              </div>
-              <div className="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur">
-                <div className="text-2xl font-semibold text-white">M.Sc. Ed.</div>
-                <div className="mt-1">special education expertise</div>
-              </div>
-              <div className="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur">
-                <div className="text-2xl font-semibold text-white">Distinct Niche</div>
-                <div className="mt-1">neurodivergence + brain recovery support + education + adventure</div>
-              </div>
-            </div>
-          </div>
+<a href="#book" className="bg-teal-400 text-black px-5 py-2 rounded-xl font-semibold">Book Session</a>
 
-          <div className="lg:pl-8">
-            <div className="rounded-[2rem] border border-white/10 bg-white/10 p-7 shadow-2xl shadow-black/30 backdrop-blur-xl">
-              <div className="text-sm font-semibold uppercase tracking-[0.18em] text-teal-200">Lead magnet offer</div>
-              <h2 className="mt-4 text-3xl font-semibold text-white">Free Guide</h2>
-              <p className="mt-3 text-xl leading-8 text-slate-100">
-                Brain-Friendly Strategies for Focus, Confidence, and Cognitive Recovery
-              </p>
-              <p className="mt-5 text-sm leading-7 text-slate-200">
-                A practical, credibility-building PDF for LinkedIn traffic. Designed to turn visitors into qualified leads for coaching, seminars, and organizational training.
-              </p>
-              <div className="mt-8 space-y-3">
-                <input
-                  type="text"
-                  placeholder="Your name"
-                  className="w-full rounded-2xl border border-white/10 bg-white/90 px-4 py-3 text-slate-900 outline-none placeholder:text-slate-500"
-                />
-                <input
-                  type="email"
-                  placeholder="Your email"
-                  className="w-full rounded-2xl border border-white/10 bg-white/90 px-4 py-3 text-slate-900 outline-none placeholder:text-slate-500"
-                />
-                <button className="w-full rounded-2xl bg-teal-400 px-5 py-3.5 font-semibold text-slate-900 transition hover:-translate-y-0.5">
-                  Send Me the Free Guide
-                </button>
-              </div>
-              <p className="mt-4 text-xs leading-6 text-slate-300">
-                Recommended email sequence: guide delivery → credibility email → seminar invite → Strategy Intensive offer.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
+</div>
+</header>
 
-      <section id="about" className="mx-auto max-w-7xl px-6 py-20 md:px-10 lg:px-12">
-        <div className="grid gap-12 lg:grid-cols-[1fr_1fr] lg:items-start">
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-700">About Melanie</p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight md:text-5xl">Authority with warmth, structure, and lived understanding.</h2>
-            <p className="mt-6 text-lg leading-8 text-slate-700">
-              Melanie Gagnon is a Special Education Specialist with a Master of Science in Education and more than 25 years of experience supporting diverse learners across educational, individualized, and experiential settings. Her work blends neuro-informed strategy, cognitive support, executive functioning systems, and confidence rebuilding.
-            </p>
-            <p className="mt-5 text-lg leading-8 text-slate-700">
-              She is not a physician or psychotherapist. Her services are positioned as coaching, education, and practical strategy support for people navigating neurodivergence, learning complexity, and cognitive disruption.
-            </p>
-          </div>
-          <div className="grid gap-6 md:grid-cols-2">
-            {pillars.map((pillar) => (
-              <div key={pillar.title} className="rounded-[1.75rem] border border-slate-200 bg-white p-7 shadow-sm">
-                <h3 className="text-xl font-semibold text-slate-900">{pillar.title}</h3>
-                <p className="mt-4 leading-7 text-slate-700">{pillar.text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="bg-white">
-        <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 md:px-10 lg:grid-cols-[0.95fr_1.05fr] lg:px-12">
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-700">Who this serves</p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight md:text-5xl">Support for people navigating complex learning and cognitive realities.</h2>
-            <p className="mt-6 text-lg leading-8 text-slate-700">
-              This brand is especially compelling for adults with ADHD or autism, professionals under cognitive strain, parents seeking practical guidance, educators supporting diverse learners, and individuals rebuilding after concussion or brain injury.
-            </p>
-          </div>
-          <div className="rounded-[2rem] bg-slate-100 p-8">
-            <h3 className="text-xl font-semibold text-slate-900">Clients often want help with:</h3>
-            <ul className="mt-6 space-y-4">
-              {outcomes.map((item) => (
-                <li key={item} className="flex items-start gap-3">
-                  <span className="mt-1 inline-block h-2.5 w-2.5 rounded-full bg-teal-500" />
-                  <span className="leading-7 text-slate-700">{item}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </section>
+<section className="max-w-7xl mx-auto px-6 py-28 grid lg:grid-cols-2 gap-16">
 
-      <section id="lead-magnet" className="mx-auto max-w-7xl px-6 py-20 md:px-10 lg:px-12">
-        <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr]">
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-700">Lead magnet</p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight md:text-5xl">The trust-building asset that feeds the whole funnel.</h2>
-            <p className="mt-6 text-lg leading-8 text-slate-700">
-              Offer a free guide with actionable insights and strong positioning. This helps LinkedIn visitors experience your expertise before they book. Suggested title:
-            </p>
-            <div className="mt-6 rounded-[1.75rem] border border-teal-100 bg-teal-50 p-7">
-              <h3 className="text-2xl font-semibold text-slate-900">Brain-Friendly Strategies for Focus, Confidence, and Cognitive Recovery</h3>
-              <ul className="mt-5 space-y-3 text-slate-700">
-                <li>• 7 common patterns in neurodivergent or cognitively overloaded adults</li>
-                <li>• a simple framework for pacing, planning, and follow-through</li>
-                <li>• practical communication tools for work, school, or home</li>
-                <li>• Melanie’s scope-safe coaching philosophy and next steps</li>
-              </ul>
-            </div>
-          </div>
-          <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm">
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-700">Email sequence</p>
-            <div className="mt-6 space-y-5 text-slate-700">
-              <div>
-                <div className="font-semibold text-slate-900">Email 1 — Delivery</div>
-                <p className="mt-1 leading-7">Deliver the guide and reinforce your positioning.</p>
-              </div>
-              <div>
-                <div className="font-semibold text-slate-900">Email 2 — Credibility</div>
-                <p className="mt-1 leading-7">Share your background, why this work matters, and who you help best.</p>
-              </div>
-              <div>
-                <div className="font-semibold text-slate-900">Email 3 — Micro win</div>
-                <p className="mt-1 leading-7">Teach one practical strategy that gives a fast result.</p>
-              </div>
-              <div>
-                <div className="font-semibold text-slate-900">Email 4 — Invitation</div>
-                <p className="mt-1 leading-7">Invite readers to the Strategy Intensive or upcoming seminar.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+<div>
 
-      <section id="programs" className="bg-slate-900 text-white">
-        <div className="mx-auto max-w-7xl px-6 py-20 md:px-10 lg:px-12">
-          <div className="max-w-3xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-300">Offers</p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight md:text-5xl">A value ladder that moves people from interest to investment.</h2>
-            <p className="mt-6 text-lg leading-8 text-slate-300">
-              This offer stack gives you an accessible entry point, a premium core offer, and higher-ticket organizational services.
-            </p>
-          </div>
-          <div className="mt-12 grid gap-6 xl:grid-cols-4">
-            {programs.map((program) => (
-              <div
-                key={program.title}
-                className={`rounded-[2rem] border p-7 ${program.featured ? "border-teal-300 bg-white text-slate-900 shadow-xl" : "border-white/10 bg-white/5 text-white"}`}
-              >
-                <div className="flex items-start justify-between gap-4">
-                  <div>
-                    <h3 className="text-2xl font-semibold">{program.title}</h3>
-                    <p className={`mt-2 text-sm ${program.featured ? "text-slate-600" : "text-slate-300"}`}>{program.subtitle}</p>
-                  </div>
-                  {program.featured ? (
-                    <span className="rounded-full bg-teal-400 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-slate-900">Core offer</span>
-                  ) : null}
-                </div>
-                <div className={`mt-6 text-4xl font-semibold ${program.featured ? "text-slate-900" : "text-white"}`}>{program.price}</div>
-                <p className={`mt-4 leading-7 ${program.featured ? "text-slate-700" : "text-slate-300"}`}>{program.description}</p>
-                <ul className="mt-6 space-y-3">
-                  {program.features.map((feature) => (
-                    <li key={feature} className="flex gap-3">
-                      <span className={`mt-2 inline-block h-2 w-2 rounded-full ${program.featured ? "bg-teal-500" : "bg-teal-300"}`} />
-                      <span className={`leading-7 ${program.featured ? "text-slate-700" : "text-slate-200"}`}>{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-                <button className={`mt-8 w-full rounded-2xl px-5 py-3.5 font-semibold transition hover:-translate-y-0.5 ${program.featured ? "bg-slate-900 text-white" : "bg-white text-slate-900"}`}>
-                  {program.cta}
-                </button>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+<h1 className="text-5xl font-bold leading-tight">
+Neurodivergence & Brain Injury Coaching for High‑Functioning Thinkers
+</h1>
 
-      <section id="seminars" className="mx-auto max-w-7xl px-6 py-20 md:px-10 lg:px-12">
-        <div className="grid gap-10 lg:grid-cols-[1fr_0.9fr]">
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-700">Seminars and speaking</p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight md:text-5xl">Seminars that convert authority into organizational revenue.</h2>
-            <div className="mt-8 grid gap-4 md:grid-cols-2">
-              {[
-                "Supporting neurodivergent learners without lowering expectations",
-                "Brain-friendly systems for fatigue, focus, and follow-through",
-                "Invisible disabilities in education and the workplace",
-                "Confidence rebuilding after cognitive disruption",
-              ].map((topic) => (
-                <div key={topic} className="rounded-[1.5rem] border border-slate-200 bg-white p-5 shadow-sm">
-                  <p className="leading-7 text-slate-700">{topic}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-          <div className="rounded-[2rem] border border-slate-200 bg-slate-100 p-8">
-            <h3 className="text-2xl font-semibold text-slate-900">Suggested speaking rates</h3>
-            <div className="mt-6 space-y-5 text-slate-700">
-              <div>
-                <div className="text-lg font-semibold text-slate-900">LinkedIn Live / Virtual Seminar</div>
-                <div className="mt-1">$750–$2,500</div>
-              </div>
-              <div>
-                <div className="text-lg font-semibold text-slate-900">Half-Day Training</div>
-                <div className="mt-1">$3,500–$5,500</div>
-              </div>
-              <div>
-                <div className="text-lg font-semibold text-slate-900">Full-Day Workshop</div>
-                <div className="mt-1">$6,500–$9,500</div>
-              </div>
-              <div>
-                <div className="text-lg font-semibold text-slate-900">Keynote</div>
-                <div className="mt-1">$5,000–$8,500</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+<p className="mt-8 text-xl text-gray-300">
+Melanie Gagnon, M.Sc.Ed., helps neurodivergent adults, professionals, and brain injury survivors rebuild confidence, focus, and sustainable performance.
+</p>
 
-      <section className="bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-20 md:px-10 lg:px-12">
-          <div className="max-w-3xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-700">Social proof</p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight md:text-5xl">Use testimonials, school outcomes, and workshop feedback here.</h2>
-            <p className="mt-6 text-lg leading-8 text-slate-700">
-              Replace these placeholders with real language from clients, colleagues, schools, or professional contacts. This section matters because it converts credibility into trust.
-            </p>
-          </div>
-          <div className="mt-12 grid gap-6 md:grid-cols-3">
-            {testimonials.map((testimonial) => (
-              <div key={testimonial.name} className="rounded-[1.75rem] border border-slate-200 bg-stone-50 p-7 shadow-sm">
-                <p className="text-lg leading-8 text-slate-700">“{testimonial.quote}”</p>
-                <div className="mt-6 text-sm font-semibold uppercase tracking-[0.14em] text-teal-700">{testimonial.name}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+<div className="mt-10 flex gap-4">
+<a href="#guide" className="bg-teal-400 text-black px-6 py-3 rounded-xl font-semibold">Get Free Guide</a>
+<a href="#programs" className="border border-white/30 px-6 py-3 rounded-xl">View Programs</a>
+</div>
 
-      <section className="mx-auto max-w-7xl px-6 py-20 md:px-10 lg:px-12">
-        <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr]">
-          <div className="rounded-[2rem] bg-slate-100 p-8">
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-700">LinkedIn funnel</p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight md:text-4xl">How LinkedIn feeds this site.</h2>
-            <ol className="mt-6 space-y-5 text-slate-700">
-              <li><span className="font-semibold text-slate-900">1.</span> Publish authority posts around invisible disability, brain-friendly systems, neurodivergence, and cognitive stamina.</li>
-              <li><span className="font-semibold text-slate-900">2.</span> Send readers to the free guide, not straight to the sales page.</li>
-              <li><span className="font-semibold text-slate-900">3.</span> Nurture with four emails and invite qualified leads into the Strategy Intensive.</li>
-              <li><span className="font-semibold text-slate-900">4.</span> Upsell into monthly coaching, group seminars, or organizational workshops.</li>
-            </ol>
-          </div>
-          <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm">
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-700">Content prompts</p>
-            <div className="mt-6 space-y-4 text-slate-700">
-              {linkedInPosts.map((post) => (
-                <div key={post} className="rounded-2xl bg-stone-50 p-4 leading-7">{post}</div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
+<div className="mt-12 grid grid-cols-3 gap-6 text-center">
 
-      <section id="faq" className="bg-teal-50">
-        <div className="mx-auto max-w-7xl px-6 py-20 md:px-10 lg:px-12">
-          <div className="max-w-3xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-700">FAQ</p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight md:text-5xl">Clear answers remove hesitation.</h2>
-          </div>
-          <div className="mt-12 grid gap-6 lg:grid-cols-2">
-            {faqs.map((item) => (
-              <div key={item.q} className="rounded-[1.75rem] border border-teal-100 bg-white p-7 shadow-sm">
-                <h3 className="text-xl font-semibold text-slate-900">{item.q}</h3>
-                <p className="mt-4 leading-7 text-slate-700">{item.a}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+<div>
+<div className="text-3xl font-bold">25+</div>
+<div className="text-gray-400 text-sm">Years Experience</div>
+</div>
 
-      <section className="bg-slate-900 text-white">
-        <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-12">
-          <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8 md:p-10">
-            <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
-              <div>
-                <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-300">Primary call to action</p>
-                <h2 className="mt-4 text-3xl font-semibold tracking-tight md:text-4xl">Start with the free guide or book a Strategy Intensive.</h2>
-                <p className="mt-5 text-lg leading-8 text-slate-300">
-                  This two-path conversion model captures colder LinkedIn leads and warmer ready-to-buy visitors at the same time.
-                </p>
-              </div>
-              <div className="flex flex-col gap-4 lg:items-end">
-                <a href="#lead-magnet" className="rounded-2xl bg-teal-400 px-6 py-4 text-center font-semibold text-slate-900 transition hover:-translate-y-0.5">Get the Free Guide</a>
-                <a href="#programs" className="rounded-2xl border border-white/20 px-6 py-4 text-center font-semibold text-white transition hover:bg-white/5">Book a Strategy Intensive</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+<div>
+<div className="text-3xl font-bold">M.Sc.Ed.</div>
+<div className="text-gray-400 text-sm">Special Education</div>
+</div>
 
-      <footer className="border-t border-slate-200 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-10 text-sm leading-7 text-slate-600 md:px-10 lg:px-12">
-          <p>
-            Disclaimer: Services provided through NeuroRise Learning are educational and coaching-based in nature. They are not medical, psychological, or therapeutic services and are not a substitute for licensed health care, diagnosis, or treatment.
-          </p>
-          <p className="mt-4 text-slate-500">© NeuroRise Learning. All rights reserved.</p>
-        </div>
-      </footer>
-    </div>
-  );
+<div>
+<div className="text-3xl font-bold">100s</div>
+<div className="text-gray-400 text-sm">Students Supported</div>
+</div>
+
+</div>
+
+</div>
+
+<div className="bg-gradient-to-br from-teal-900 to-black rounded-3xl p-10 border border-white/10">
+
+<h2 className="text-3xl font-semibold">Free Guide</h2>
+
+<p className="mt-4 text-gray-300">
+Brain‑Friendly Systems for Focus, Confidence, and Cognitive Recovery
+</p>
+
+<div className="mt-8 space-y-4">
+
+<input placeholder="Name" className="w-full p-3 rounded-lg bg-black border border-white/20"/>
+<input placeholder="Email" className="w-full p-3 rounded-lg bg-black border border-white/20"/>
+
+<button className="w-full bg-teal-400 text-black py-3 rounded-xl font-semibold">Send My Guide</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="about" className="max-w-7xl mx-auto px-6 py-24">
+
+<h2 className="text-4xl font-bold mb-12">Why Melanie Is Different</h2>
+
+<div className="grid md:grid-cols-4 gap-8">
+
+{pillars.map(p=> (
+<div key={p.title} className="bg-neutral-900 p-8 rounded-2xl border border-white/10">
+<h3 className="text-xl font-semibold">{p.title}</h3>
+<p className="mt-4 text-gray-400">{p.text}</p>
+</div>
+))}
+
+</div>
+
+</section>
+
+
+<section id="programs" className="bg-neutral-950 py-28">
+
+<div className="max-w-7xl mx-auto px-6">
+
+<h2 className="text-4xl font-bold mb-16">Programs</h2>
+
+<div className="grid md:grid-cols-4 gap-8">
+
+{programs.map(p=> (
+<div key={p.title} className={`p-8 rounded-2xl border ${p.featured?"bg-white text-black":"bg-black border-white/10"}`}>
+
+<h3 className="text-xl font-semibold">{p.title}</h3>
+
+<p className="text-sm mt-1 opacity-70">{p.subtitle}</p>
+
+<div className="text-3xl font-bold mt-4">{p.price}</div>
+
+<ul className="mt-6 space-y-2 text-sm">
+{p.features.map(f=> <li key={f}>• {f}</li>)}
+</ul>
+
+<button className={`mt-8 w-full py-3 rounded-xl font-semibold ${p.featured?"bg-black text-white":"bg-teal-400 text-black"}`}>
+Learn More
+</button>
+
+</div>
+))}
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="seminars" className="max-w-7xl mx-auto px-6 py-24">
+
+<h2 className="text-4xl font-bold">Speaking & Seminars</h2>
+
+<p className="mt-6 text-xl text-gray-300 max-w-3xl">
+Melanie delivers high‑impact seminars for schools, organizations, and leadership teams on neurodivergent performance, invisible disabilities, and brain‑friendly systems.
+</p>
+
+<div className="mt-12 grid md:grid-cols-2 gap-8">
+
+<div className="bg-neutral-900 p-8 rounded-2xl">
+<h3 className="text-xl font-semibold">Keynote</h3>
+<p className="mt-2">$5,000 – $9,000</p>
+</div>
+
+<div className="bg-neutral-900 p-8 rounded-2xl">
+<h3 className="text-xl font-semibold">Corporate Workshop</h3>
+<p className="mt-2">$4,500 – $8,000</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="book" className="bg-teal-900 py-24">
+
+<div className="max-w-5xl mx-auto text-center px-6">
+
+<h2 className="text-4xl font-bold">Start With a Strategy Session</h2>
+
+<p className="mt-6 text-xl">
+The Strategy Intensive is the fastest way to clarify your path forward.
+</p>
+
+<a className="inline-block mt-10 bg-black text-white px-8 py-4 rounded-xl font-semibold">
+Book Now
+</a>
+
+</div>
+
+</section>
+
+
+<footer className="border-t border-white/10 py-10 text-center text-sm text-gray-400">
+
+<p>
+Disclaimer: NeuroRise Learning provides coaching, education, and seminar services only. These services are not medical, psychological, or therapeutic treatment.
+</p>
+
+</footer>
+
+</div>
+)
 }
